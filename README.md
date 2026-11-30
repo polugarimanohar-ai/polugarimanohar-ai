@@ -11,14 +11,13 @@ I'm continuously learning and developing projects using Python, Generative AI, R
 📍 India
 
 🛠️ Technical Skills
-
-  Programming: Python, Java, SQL, JavaScript
-  AI & Generative AI: Generative AI, LLMs, Prompt Engineering, NLP, RAG, AI Agents
-  Frameworks: LangChain, LangGraph, LlamaIndex, FastAPI, Flask
-  Vector Databases: ChromaDB, FAISS, Pinecone, Qdrant
-  Machine Learning & Computer Vision: Hugging Face, OpenCV, YOLO, OCR
-  Automation & Tools: n8n, Docker, Git, GitHub
-  Cloud: AWS and Azure fundamentals
+  Programming: Python, Java, SQL, JavaScript.
+  AI & Generative AI: Generative AI, LLMs, Prompt Engineering, NLP, RAG, AI Agents.
+  Frameworks: LangChain, LangGraph, LlamaIndex, FastAPI, Flask.
+  Vector Databases: ChromaDB, FAISS, Pinecone, Qdrant.
+  Machine Learning & Computer Vision: Hugging Face, OpenCV, YOLO, OCR.
+  Automation & Tools: n8n, Docker, Git, GitHub.
+  Cloud: AWS and Azure fundamentals.
 
 🚀 Featured Projects
   1. AI Resume Analyzer
